@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qwen-specdecode-experiment"
+version = "0.1.0"
+description = "Two-GPU multi-scenario Qwen2.5 parallel speculative decoding experiment"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.4",
+    "transformers>=4.57,<5",
+    "safetensors>=0.4",
+]
+
+[project.scripts]
+specdecode-experiment = "specdecode.experiment:main"
+
+[tool.setuptools.packages.find]
+include = ["specdecode*"]
