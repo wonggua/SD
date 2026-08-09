@@ -2,5 +2,3 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 .pytest_cache/
-results*.csv
-*_results.csv
